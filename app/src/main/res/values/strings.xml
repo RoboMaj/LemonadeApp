@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Lemonade</string>
+
+    <!-- Content Descriptions for Images -->
+    <string name="lemon_tree_content_description">Lemon tree</string>
+    <string name="lemon_content_description">Lemon</string>
+    <string name="lemonade_content_description">Glass of lemonade</string>
+    <string name="empty_glass_content_description">Empty glass</string>
+
+    <!-- Text Labels for each step -->
+    <string name="lemon_tree_action_description">Tap the lemon tree to select a lemon.</string>
+    <string name="lemon_squeeze_action_description">Keep tapping the lemon to squeeze it.</string>
+    <string name="lemonade_drink_action_description">Tap the lemonade to drink it.</string>
+    <string name="empty_glass_action_description">Tap the empty glass to start again.</string>
+    <string name="app_name_header">Lemonade</string>
+</resources>
