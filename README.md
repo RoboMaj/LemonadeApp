@@ -36,6 +36,4 @@ This app demonstrates basic Jetpack Compose concepts, including:
 *   [Jetpack Compose](https://developer.android.com/jetpack/compose) - Android's modern toolkit for building native UI
 *   [Material 3](https://m3.material.io/) - The latest version of Google's open-source design system
 
----
 
-*You can add screenshots of your app here to make the README more engaging!*
